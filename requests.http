@@ -21,3 +21,15 @@ Content-Type: application/json
 ###
 GET http://localhost:8080/maintenance-request-service/api/maintenance-requests/1/technician
 
+###
+GET http://localhost:8080/technician-service/api/technicians
+
+###
+GET http://localhost:8080/maintenance-request-service/api/maintenance-requests
+
+###
+GET http://localhost:8080/technician-service/api/technicians/
+
+###
+GET http://localhost:8080/maintenance-request-service/api/maintenance-requests/1
+
