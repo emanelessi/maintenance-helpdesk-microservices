@@ -1,0 +1,18 @@
+POST http://localhost:8082/api/maintenance-requests
+Content-Type: application/json
+
+{
+  "title": "Fix office computer",
+  "description": "The computer does not turn on",
+  "priority": "HIGH",
+  "technicianId": 1
+}
+
+### Get all maintenance requests
+GET http://localhost:8082/api/maintenance-requests
+
+### Get request by ID
+GET http://localhost:8082/api/maintenance-requests/1
+
+###
+GET http://localhost:8082/api/maintenance-requests/1/technician

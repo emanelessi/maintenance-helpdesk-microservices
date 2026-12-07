@@ -1,0 +1,4 @@
+GET http://localhost:8080/technician-service/api/technicians
+
+###
+GET http://localhost:8080/maintenance-request-service/api/maintenance-requests

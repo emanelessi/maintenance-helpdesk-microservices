@@ -1,0 +1,23 @@
+POST http://localhost:8080/technician-service/api/technicians
+Content-Type: application/json
+
+{
+  "name": "Omar Ahmad",
+  "email": "omar@helpdesk.com",
+  "specialization": "Hardware Maintenance"
+}
+
+###
+POST http://localhost:8080/maintenance-request-service/api/maintenance-requests
+Content-Type: application/json
+
+{
+  "title": "Fix office computer",
+  "description": "The computer does not turn on",
+  "priority": "HIGH",
+  "technicianId": 1
+}
+
+###
+GET http://localhost:8080/maintenance-request-service/api/maintenance-requests/1/technician
+

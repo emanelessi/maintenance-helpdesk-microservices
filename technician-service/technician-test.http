@@ -1,0 +1,10 @@
+POST http://localhost:8081/api/technicians
+Content-Type: application/json
+
+{
+  "name": "Omar Ahmad",
+  "email": "omar@helpdesk.com",
+  "specialization": "Hardware Maintenance"
+}
+###
+GET http://localhost:8081/api/technicians
